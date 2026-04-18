@@ -1,0 +1,41 @@
+:root {
+  --background-color: white;
+  --text-color: black;
+}
+
+.dark-theme{
+    --background-color:black;
+    --text-color: white;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s;
+}
+
+.message-popup{
+    display: none;
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+    border: 2px;
+}
+
+.positive {
+    display: flex;
+    background-color: green;
+    font-weight: bold;
+}
+
+.negative {
+    display: flex;
+    background-color: red;
+    font-weight: bold;
+}
+
+.null  {
+    display: flex;
+    background-color: gray;
+    font-weight: bold;
+}
