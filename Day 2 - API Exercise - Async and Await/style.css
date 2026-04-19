@@ -1,0 +1,51 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    width: auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.result {
+    display: flex;
+    background-color: blue;
+    height: 100px;
+    width: 600px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid black;
+    border-radius: 5px;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+    white-space: pre-line; /* Necessário para que o HTML leia a quebra de linhas feita no async function */
+}
+
+
+.positive { /* Estilização quando o fetch for sucedido */
+    background-color: green;
+    width: fit-content;
+}
+
+.negative { /* Estilização quando o fetch falhar */
+    background-color: red;
+    width: fit-content;
+}
+
+.loading { /*Estilização para demonstrar que o processo está sendo feito. */
+    background-color: yellow;
+    width: fit-content;
+}
