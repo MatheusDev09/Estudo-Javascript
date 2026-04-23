@@ -4,35 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>E-commerce Fake Store</title>
-    <style>
-        body { font-family: system-ui, sans-serif; background-color: #f3f4f6; color: #1f2937; margin: 0; padding: 40px; }
-        header { text-align: center; margin-bottom: 40px; }
-        button { background: #10b981; color: white; border: none; padding: 12px 24px; border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: bold; transition: background 0.3s;}
-        button:hover { background: #059669; }
-        button:disabled { background: #9ca3af; cursor: not-allowed; }
-
-        #feedback { text-align: center; font-size: 18px; margin-bottom: 20px; font-weight: 500; min-height: 27px; }
-        .erro { color: #dc2626; }
-        .certo {color: #10b981;}
-        .carregando {color: yellow;}
-
-        /* Novo conceito CSS: Grid Layout para a vitrine */
-        #vitrine { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
-            gap: 20px; 
-            max-width: 1000px; 
-            margin: 0 auto;
-        }
-
-        .produto-card { 
-            background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            display: flex; flex-direction: column; align-items: center; text-align: center;
-        }
-        .produto-card img { max-width: 100px; height: 100px; object-fit: contain; margin-bottom: 15px; }
-        .produto-card h3 { font-size: 16px; margin: 0 0 10px 0; color: #374151; }
-        .produto-card p { font-size: 18px; font-weight: bold; color: #10b981; margin: 0; }
-    </style>
+    <link href="style.css" rel="stylesheet">
 </head>
 <body>
     <header>
