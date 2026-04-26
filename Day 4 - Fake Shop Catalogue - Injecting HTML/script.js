@@ -1,7 +1,6 @@
 const btnSearch = document.querySelector("#btn-carregar");
 const vitrine = document.querySelector("#vitrine");
 const feedback = document.querySelector("#feedback");
-
 /* Função para causar uma espera proposital na requisição para testar o loading */
 const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
